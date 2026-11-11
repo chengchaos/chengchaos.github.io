@@ -75,7 +75,7 @@ By following these steps, you can significantly improve your Python package inst
 
 ### 0x21 方法一：使用配置文件 (推荐，通杀所有模式)
 
-通过配置 uv 的原生配置文件，无论是 uv pip 还是 uv add 都能直接生效。这也是目前最推荐的做法。
+通过配置 [uv](https://docs.astral.org.cn/uv/) 的原生配置文件，无论是 `uv pip` 还是 `uv add` 都能直接生效。这也是目前最推荐的做法。
 
 #### 1. 全局配置 (uv.toml)
 

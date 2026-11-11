@@ -4,7 +4,7 @@ key: 2026-06-06
 tags: Python uv docker dockerfile
 ---
 
-在 Docker 中使用 uv 可以高效管理 Python 项目的依赖与环境，并通过多阶段构建优化镜像体积与构建速度。
+在 Docker 中使用 [uv](https://docs.astral.org.cn/uv/) 可以高效管理 Python 项目的依赖与环境，并通过多阶段构建优化镜像体积与构建速度。
 
 <!--more-->
 
