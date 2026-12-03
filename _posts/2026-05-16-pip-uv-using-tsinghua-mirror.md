@@ -126,8 +126,35 @@ uv python install cpython-3.8.20
 cd my_ project_dir
 uv venv
 
+# 方式1：使用 --python 参数直接指定
+uv init --python 3.9
+# 这将创建一个使用Python 3.9的新项目
+
+# 方式2：指定精确版本
+uv init --python 3.11.5
+
+# 方式3：使用conda环境中的Python
+uv init --python /path/to/your/python
+
+
+
+
 # 指定 python 版本
 uv venv --python=3.8.20 .venv
+
+##### 更改项目的 python 版本 #####
+# 1. 首先，删除旧的虚拟环境（重要！）
+rm -rf .venv  # Linux/macOS
+# 或 rmdir /s .venv  # Windows
+
+# 2. 使用指定版本重新创建虚拟环境
+uv python pin 3.10  # 方法1：使用pin命令
+# 或
+uv venv --python 3.10  # 方法2：重新创建venv
+
+# 3. 重新同步所有依赖
+uv sync
+
 
 # 代替 pip
 uv pip install requests flask
