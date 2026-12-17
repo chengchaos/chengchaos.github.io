@@ -63,6 +63,9 @@ mysql> show variables like 'datadir';
 | datadir       | /var/lib/mysql/ |
 +---------------+-----------------+
 1 row in set (0.00 sec)
+
+sudo mkdir -p /data/mysql/lib/mysql
+
 ```
 
 2. 停止 MySQL 服务
